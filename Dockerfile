@@ -18,4 +18,4 @@ COPY . .
 # EXPOSE 8000
 
 # Run the main application
-CMD ["python", "main.py"]
+CMD ["python", "app.py"]
