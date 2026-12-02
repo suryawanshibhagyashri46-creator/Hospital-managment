@@ -1,0 +1,21 @@
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Local SQLite databases (if database.py uses SQLite)
+*.db
+*.sqlite3
+
+# Environment variables & secrets
+.env
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
